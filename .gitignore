@@ -1,0 +1,7 @@
+aegis_private.locked
+aegis_public.key
+aegis_used_orders/
+order.json
+*.locked
+*.unlocked
+__pycache__/
